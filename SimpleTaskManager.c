@@ -86,7 +86,7 @@ void saveTask(int all) { //saves task in file
 }
 
 
-int loadTask() { //coloca as tarefas no ponteiro do struct
+int loadTask() { //stores tasks in the pointer of struct
     FILE *file = fopen("tasks.txt", "r"); //there is no changes ,therefore, opens in reading mode
     
     if (file == NULL) {
