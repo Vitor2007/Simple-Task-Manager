@@ -222,11 +222,11 @@ int listing(int all, int menu) {
 }
 
 int solving(int all, int menu) {
-    char search[51];//armazena o que sera buscado no sistema
-    printf("\nDigite 1 para marcar tarefa como solvingda e 2 para apagar tarefa\n");
-    scanf("%d", &menu);//leitura para saber o que feito
+    char search[51];//store searching string
+    printf("\nWrite 1 to finish task and 2 to delete task\n");
+    scanf("%d", &menu);//reads what user sants
 
-    printf("\nDigite qual tarefa sera marcada como solvingda ou apagada: \n");
+    printf("\nWhat task will be searched for: \n");
     scanf(" %62[^\n]", search);
 
     int *a = malloc(1 * sizeof(int));
